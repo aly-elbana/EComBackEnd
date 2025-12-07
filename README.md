@@ -114,11 +114,3 @@ API base URL: `http://localhost:3000/api/v1/`
 - `MONGO_PASSWORD` - MongoDB password
 - `JWT_SECRET` - Secret key for JWT token generation
 
-## License
-
-ISC
-
-## Author
-
-[Your Name]
-
